@@ -328,7 +328,7 @@ try {
                                 <span class="separator"></span>
                                 <span><i class="fa-solid fa-location-dot"></i><?= htmlspecialchars($conf['lieu']) ?></span>
                             </div>
-                            <a class="details" href="inscription.php?id=<?= (int)$conf['id'] ?>">Voir les détails <i class="fa-solid fa-arrow-right"></i></a>
+                            <a class="details" href="details.php?id=<?= (int)$conf['id'] ?>">Voir les détails <i class="fa-solid fa-arrow-right"></i></a>
                         </div>
                     </article>
                 <?php endforeach; ?>

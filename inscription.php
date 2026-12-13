@@ -1,6 +1,6 @@
 <?php
 // Connexion à la base de données
-require_once 'db.php';
+require_once 'config/db.php';
 
 $message = "";
 $messageType = "error"; // "error" ou "success"

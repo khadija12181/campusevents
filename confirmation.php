@@ -1,6 +1,6 @@
 <<?php
 // Connexion à la base de données
-require_once 'db.php';
+require_once 'config/db.php';
 
 // Récupération sécurisée de l'ID de l'inscription depuis l'URL
 $inscription_id = isset($_GET['id']) ? (int)$_GET['id'] : 0;

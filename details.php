@@ -1,6 +1,6 @@
 
 <?php
-require_once 'db.php';
+require_once 'config/db.php';
 
 // التحقق من وجود رقم المؤتمر في الرابط
 if (!isset($_GET['id']) || !filter_var($_GET['id'], FILTER_VALIDATE_INT)) {
